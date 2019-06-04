@@ -1,0 +1,4 @@
+= IEEE =
+
+= ISTQB =
+[https://www.rogeriodasilva.com/software-testing-foundation-topic-cheat-sheet-istqb-iseb/ Mindmmap]
