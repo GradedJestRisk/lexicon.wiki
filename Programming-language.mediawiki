@@ -1,0 +1,14 @@
+{|
+! Name        !! Typing  !!        !! Type-checking!!       !! Functional
+|-
+! Name        !! Static !! Dynamic !! Strong      !! Weak  !! 
+|-
+| JavaScript  ||   _     ||    X    ||     _        ||  X    ||   X
+|-
+| Python      ||   _     ||    X    ||      X       ||  _    ||   X
+|-
+| Perl        || X (use strict) ||    X    ||      X       ||  _    ||   X
+|-
+| Java        ||   X    ||   _      ||      X       ||  _    ||   X
+|-
+|}
