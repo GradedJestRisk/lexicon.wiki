@@ -42,3 +42,24 @@ Comparison rules (equality, conditional expression / boolean ) came first in a w
 === Conversion rules ===
 
 === Equality ===
+
+
+== Pro / Con ==
+Static - Dynamic
+{|
+! Name     !! Pro                                !! Con
+|-
+| Static  || No shadowing                        !! More code (variable declaration)
+|-
+| Dynamic || Less code (no variable declaration) !! Unwilling shadowing (semantic checker lessens risk)
+|}
+
+
+Strong - Weak
+{|
+! Name   !! Pro                                 !! Con
+|-
+| Strong || Less errors                          !! More errors (type mismatch)
+|-
+| Weak   || Less code (deal with multiple types at once) !! Unwilling results (forget implicits conversion rules)
+|}
