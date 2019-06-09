@@ -49,9 +49,9 @@ Static - Dynamic
 {|
 ! Name     !! Pro                                !! Con
 |-
-| Static  || No shadowing                        !! More code (variable declaration)
+| Static  || No shadowing                        || More code (variable declaration)
 |-
-| Dynamic || Less code (no variable declaration) !! Unwilling shadowing (semantic checker lessens risk)
+| Dynamic || Less code (no variable declaration) || Unwilling shadowing (semantic checker lessens risk)
 |}
 
 
@@ -59,7 +59,7 @@ Strong - Weak
 {|
 ! Name   !! Pro                                 !! Con
 |-
-| Strong || Less errors                          !! More errors (type mismatch)
+| Strong || Less errors                          || More errors (type mismatch)
 |-
-| Weak   || Less code (deal with multiple types at once) !! Unwilling results (forget implicits conversion rules)
+| Weak   || Less code (deal with multiple types at once) || Unwilling results (forget implicits conversion rules)
 |}
