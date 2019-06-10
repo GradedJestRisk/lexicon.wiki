@@ -1,3 +1,4 @@
+= Overview =
 {|
 ! Name        !! Typing  !!        !! Type-checking!!       !! Functional
 |-
@@ -12,3 +13,6 @@
 | Java        ||   X    ||   _      ||      X       ||  _    ||   X
 |-
 |}
+
+= Functional =
+An anonymous function (function literal, lambda abstraction, or lambda expression) is a function definition that is not bound to an identifier. 
