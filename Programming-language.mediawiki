@@ -15,4 +15,12 @@
 |}
 
 = Functional =
+
+== anonymous ==
 An anonymous function (function literal, lambda abstraction, or lambda expression) is a function definition that is not bound to an identifier. 
+
+== first-class ==
+Do with functions what you can do with primitive types
+* create it ?
+* pass it as an argument
+* return it 
