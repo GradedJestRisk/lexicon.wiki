@@ -1,0 +1,3 @@
+Overview:
+* conflict (idea/people), compromise, consensus: https://blog.octo.com/la-fin-de-la-dette-technique-resoudre-les-conflits/
+* state of the art, heuristics: https://blog.octo.com/en-finir-avec-la-dette-technique/
