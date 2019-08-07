@@ -1,0 +1,13 @@
+
+= Release =
+Releasing software today has many options:
+* Live in production, but dormant features --> FEATURE Flag
+* Live in production, but selected users --> CANARY Release
+* Live in production, but a % of users --> BETA Opt-in
+* Live in production for everyone 
+
+= CI/CD =
+List:
+* deployment
+* integration
+* delivery
