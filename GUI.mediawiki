@@ -3,3 +3,4 @@ List
 *gists 
 *pane 
 *chrome : the basic structural elements used in a graphical user interface, such as window frames and scroll bars, as opposed to the content.
+* CTA: call to action (a prompt on a website that tells the user to take some specified action: Buy now !)
