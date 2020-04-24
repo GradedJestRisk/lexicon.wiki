@@ -40,7 +40,7 @@ A functions that operate on functions.
 const twice = (f, v) => f(f(v));
 const add3 = v => v + 3;
 twice(add3, 7); //  ((7 + 3) + 3) = 13
-</prer>
+</pre>
 
 == first-order ==
 All functions, but high-order, are first-order functions
